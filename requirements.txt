@@ -1,0 +1,7 @@
+langchain
+google-generativeai
+pydantic
+tiktoken
+python-dotenv
+langchain[google-genai]
+langgraph
